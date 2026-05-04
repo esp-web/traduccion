@@ -4,12 +4,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Ejemplo menú superior fijo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- Menú principal fijo -->
+    <header class="cabecera__contenedor">
+        <div class="cabecera">
+            <!-- Logo, funciona como enlace a la home -->
+            <a class="cabecera__logo" href="index.html">- Historias Alucinantes -</a>
+            <!-- Enlaces a secciones (mismo documento) -->
+            <nav class="cabecera__menu">
+                <ul>
+                    <li class="cabecera__enlace">
+                        <a href="#ancla-tarifas">
+                            <span class="material-icons">sell</span>
+                            <span class="texto-menu">Tarifas</span>
+                        </a>
+                    </li>
+                    <li class="cabecera__enlace">
+                        <a href="#ancla-galería">
+                            <span class="material-icons">photo_library</span>
+                            <span class="texto-menu">Galería</span>
+                        </a>
+                    </li>
+                    <li class="cabecera__enlace">
+                        <a href="#ancla-testomios">
+                            <span class="material-icons">format_quote</span>
+                            <span class="texto-menu">Testimonios</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
+    <main class="contenido-principal">
+
+        <!-- HERO -->
+        <section class="hero">
+            <video src="video.mp4" autoplay loop muted playsinline></video>
+            <div class="hero__texto">
+                <h1>Historias Alucinantes</h1>
+                <p>Mundos donde la magia es real, los dragones sobrevuelan montañas eternas y los héroes forjan su destino con cada paso.</p>
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section class="seccion intro">
+            <h2>Bienvenido al Reino de las Historias</h2>
+            <p>Aquí encontrarás relatos de fantasía y aventura escritos para despertar tu imaginación. Desde épicas batallas entre reinos hasta íntimas historias de personajes que descubren poderes ocultos, cada historia es una puerta a un mundo diferente.</p>
+            <p>Nuestros autores llevan años construyendo universos únicos, con mapas, razas, idiomas y leyendas propias. No leerás una historia: vivirás una experiencia.</p>
+        </section>
+
+        <!-- TARIFAS -->
+        <section class="seccion" id="ancla-tarifas">
+            <h2>Tarifas</h2>
+            <p>Elige el plan que mejor se adapte a tu apetito lector. Todos los planes incluyen acceso a nuevos capítulos cada semana y la posibilidad de descargar las historias en PDF.</p>
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>Viajero</h3>
+                    <p class="precio">Gratis</p>
+                    <ul>
+                        <li>Acceso a 3 historias completas</li>
+                        <li>1 capítulo nuevo al mes</li>
+                        <li>Comunidad de lectores</li>
+                    </ul>
+                </div>
+                <div class="tarjeta tarjeta--destacada">
+                    <h3>Explorador</h3>
+                    <p class="precio">4,99 € / mes</p>
+                    <ul>
+                        <li>Acceso ilimitado al catálogo</li>
+                        <li>Capítulos nuevos cada semana</li>
+                        <li>Descarga en PDF</li>
+                        <li>Sin anuncios</li>
+                    </ul>
+                </div>
+                <div class="tarjeta">
+                    <h3>Leyenda</h3>
+                    <p class="precio">39,99 € / año</p>
+                    <ul>
+                        <li>Todo lo del plan Explorador</li>
+                        <li>Acceso anticipado a nuevas historias</li>
+                        <li>Contenido exclusivo de autores</li>
+                        <li>Voto en decisiones de trama</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="seccion" id="ancla-galería">
+            <h2>Galería</h2>
+            <p>Ilustraciones originales creadas por nuestros artistas para dar vida a los personajes y escenarios más icónicos de nuestras historias.</p>
+            <div class="galeria">
+                <figure class="galeria__item">
+                    <img src="https://placehold.co/400x300/ffcccc/ff4d4d?text=El+Bosque+Eterno" alt="El Bosque Eterno">
+                    <figcaption>El Bosque Eterno — Historia de Lyrael</figcaption>
+                </figure>
+                <figure class="galeria__item">
+                    <img src="https://placehold.co/400x300/ffcccc/ff4d4d?text=La+Torre+de+Obsidiana" alt="La Torre de Obsidiana">
+                    <figcaption>La Torre de Obsidiana — Crónicas del Norte</figcaption>
+                </figure>
+                <figure class="galeria__item">
+                    <img src="https://placehold.co/400x300/ffcccc/ff4d4d?text=El+Gran+Dragón" alt="El Gran Dragón">
+                    <figcaption>Khareth, el Gran Dragón — Saga del Fuego</figcaption>
+                </figure>
+                <figure class="galeria__item">
+                    <img src="https://placehold.co/400x300/ffcccc/ff4d4d?text=La+Ciudad+Flotante" alt="La Ciudad Flotante">
+                    <figcaption>La Ciudad Flotante de Aeris — Los Elegidos</figcaption>
+                </figure>
+                <figure class="galeria__item">
+                    <img src="https://placehold.co/400x300/ffcccc/ff4d4d?text=El+Mapa+Antiguo" alt="El Mapa Antiguo">
+                    <figcaption>El Mapa Antiguo — Tierras Sin Nombre</figcaption>
+                </figure>
+                <figure class="galeria__item">
+                    <img src="https://placehold.co/400x300/ffcccc/ff4d4d?text=La+Batalla+Final" alt="La Batalla Final">
+                    <figcaption>La Batalla Final — El Último Reino</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- TESTIMONIOS -->
+        <section class="seccion" id="ancla-testomios">
+            <h2>Testimonios</h2>
+            <p>Lo que dicen nuestros lectores después de adentrarse en nuestros mundos.</p>
+            <div class="testimonios">
+                <blockquote class="testimonio">
+                    <p>"Empecé a leer 'La Saga del Fuego' un viernes por la tarde y no pude parar hasta el domingo. Es adictiva, emocionante y llena de giros que no te esperas."</p>
+                    <cite>— Marta G., lectora desde 2022</cite>
+                </blockquote>
+                <blockquote class="testimonio">
+                    <p>"Nunca había sido muy de fantasía, pero un amigo me recomendó 'Los Elegidos' y me enganchó desde el primer capítulo. Ahora soy suscriptor anual."</p>
+                    <cite>— Alejandro R., lector desde 2023</cite>
+                </blockquote>
+                <blockquote class="testimonio">
+                    <p>"Las ilustraciones de la galería son preciosas. Se nota que hay un equipo de artistas dedicado que ama lo que hace tanto como los autores."</p>
+                    <cite>— Sofía M., lectora desde 2021</cite>
+                </blockquote>
+            </div>
+        </section>
+
+    </main>
+
+    <footer></footer>
+
+    <!-- Botón subir -->
+    <button class="btn-subir" id="btnSubir">
+        <span class="material-icons">arrow_upward</span>
+    </button>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
